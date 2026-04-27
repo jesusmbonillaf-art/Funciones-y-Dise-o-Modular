@@ -12,3 +12,4 @@ C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\ob
 C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.pdb
 C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.genruntimeconfig.cache
 C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\ref\Funciones y Diseño Modular.dll
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.sourcelink.json

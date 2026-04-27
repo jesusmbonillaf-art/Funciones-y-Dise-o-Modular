@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Funciones y Diseño Modular")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+28cd7b1a58f3fc283bdc9273235cce452108b70e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Funciones y Diseño Modular")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Funciones y Diseño Modular")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
