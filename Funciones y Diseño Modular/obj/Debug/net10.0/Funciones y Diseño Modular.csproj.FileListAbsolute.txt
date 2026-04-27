@@ -1,0 +1,14 @@
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\bin\Debug\net10.0\Funciones y Diseño Modular.exe
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\bin\Debug\net10.0\Funciones y Diseño Modular.deps.json
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\bin\Debug\net10.0\Funciones y Diseño Modular.runtimeconfig.json
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\bin\Debug\net10.0\Funciones y Diseño Modular.dll
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\bin\Debug\net10.0\Funciones y Diseño Modular.pdb
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.AssemblyInfo.cs
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.dll
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\refint\Funciones y Diseño Modular.dll
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.pdb
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\Funciones y Diseño Modular.genruntimeconfig.cache
+C:\Users\USER\Desktop\Funciones y Diseño Modular\Funciones y Diseño Modular\obj\Debug\net10.0\ref\Funciones y Diseño Modular.dll
